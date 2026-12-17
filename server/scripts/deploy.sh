@@ -3,7 +3,7 @@
 # 用法: bash server/scripts/deploy.sh
 set -euo pipefail
 
-INSTANCE_ID="i-2ze8wr7at7dgnqy5jgef"
+INSTANCE_ID="i-2ze5vdtswdlb4zujlrb1"
 REGION="cn-beijing"
 REMOTE_DIR="/opt/beike"
 SERVICE="beike"
